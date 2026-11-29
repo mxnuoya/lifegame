@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df6cd3ac7da896643aca2039770b6947, type: 3}
+  m_Name: Item 0
+  m_EditorClassIdentifier: 
+  itemType: 0
+  itemId: 0
+  iteamName: "\u624B\u5200"
+  itemDesc: "\u4F24\u5BB3\u589E\u52A0{0}%\n\u589E\u52A0{1}\u4E2A\u6B66\u5668"
+  itemIcon: {fileID: 21300000, guid: 5d0b46934485f844b87576eafa22c714, type: 3}
+  baseDamage: 4.5
+  baseCount: 3
+  damages:
+  - 0.5
+  - 1
+  - 1.5
+  - 2
+  - 3
+  counts: 0100000001000000010000000100000002000000
+  porjectile: {fileID: 6285707659078811059, guid: 69599e5991fcf5f4c9eefb5ce089f7d2, type: 3}
+  hand: {fileID: -804849065, guid: 88003d293b6673146adbb7f5c7ea2103, type: 3}
